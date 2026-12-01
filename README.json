@@ -84,7 +84,7 @@
                         "open_issues": 128,
                         "owner": "openai",
                         "repo": "gym",
-                        "stars": 37236,
+                        "stars": 37235,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T16:54:20.214Z"
@@ -140,7 +140,7 @@
                         "open_issues": 128,
                         "owner": "openai",
                         "repo": "gym",
-                        "stars": 37236,
+                        "stars": 37235,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T16:54:20.214Z"
@@ -168,7 +168,7 @@
                         "open_issues": 128,
                         "owner": "openai",
                         "repo": "gym",
-                        "stars": 37236,
+                        "stars": 37235,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T16:54:20.214Z"
@@ -276,11 +276,11 @@
                         "id": 115744122,
                         "language": "Python",
                         "license": "Apache-2.0",
-                        "last_commit": "2026-11-30T15:22:05Z",
+                        "last_commit": "2026-12-01T17:16:07Z",
                         "open_issues": 148,
                         "owner": "google-deepmind",
                         "repo": "dm_control",
-                        "stars": 4733,
+                        "stars": 4735,
                         "topics": [
                           "artificial-intelligence",
                           "deep-learning",
@@ -344,7 +344,7 @@
                         "open_issues": 128,
                         "owner": "openai",
                         "repo": "gym",
-                        "stars": 37236,
+                        "stars": 37235,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T16:54:20.214Z"
@@ -424,11 +424,11 @@
                         "id": 115744122,
                         "language": "Python",
                         "license": "Apache-2.0",
-                        "last_commit": "2026-11-30T15:22:05Z",
+                        "last_commit": "2026-12-01T17:16:07Z",
                         "open_issues": 148,
                         "owner": "google-deepmind",
                         "repo": "dm_control",
-                        "stars": 4733,
+                        "stars": 4735,
                         "topics": [
                           "artificial-intelligence",
                           "deep-learning",
@@ -566,10 +566,10 @@
                         "language": "Python",
                         "license": "NOASSERTION",
                         "last_commit": "2026-11-27T07:41:03Z",
-                        "open_issues": 140,
+                        "open_issues": 145,
                         "owner": "ARISE-Initiative",
                         "repo": "robosuite",
-                        "stars": 2726,
+                        "stars": 2727,
                         "topics": [
                           "physics-simulation",
                           "reinforcement-learning",
@@ -641,8 +641,8 @@
                         "id": 207383121,
                         "language": "Python",
                         "license": "MIT",
-                        "last_commit": "2026-11-29T18:25:11Z",
-                        "open_issues": 24,
+                        "last_commit": "2026-12-01T18:28:14Z",
+                        "open_issues": 22,
                         "owner": "Farama-Foundation",
                         "repo": "Metaworld",
                         "stars": 1910,
@@ -730,11 +730,11 @@
                         "id": 115744122,
                         "language": "Python",
                         "license": "Apache-2.0",
-                        "last_commit": "2026-11-30T15:22:05Z",
+                        "last_commit": "2026-12-01T17:16:07Z",
                         "open_issues": 148,
                         "owner": "google-deepmind",
                         "repo": "dm_control",
-                        "stars": 4733,
+                        "stars": 4735,
                         "topics": [
                           "artificial-intelligence",
                           "deep-learning",
@@ -766,11 +766,11 @@
                         "id": 115744122,
                         "language": "Python",
                         "license": "Apache-2.0",
-                        "last_commit": "2026-11-30T15:22:05Z",
+                        "last_commit": "2026-12-01T17:16:07Z",
                         "open_issues": 148,
                         "owner": "google-deepmind",
                         "repo": "dm_control",
-                        "stars": 4733,
+                        "stars": 4735,
                         "topics": [
                           "artificial-intelligence",
                           "deep-learning",
@@ -806,7 +806,7 @@
                         "open_issues": 128,
                         "owner": "openai",
                         "repo": "gym",
-                        "stars": 37236,
+                        "stars": 37235,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T16:54:20.214Z"
@@ -834,7 +834,7 @@
                         "open_issues": 128,
                         "owner": "openai",
                         "repo": "gym",
-                        "stars": 37236,
+                        "stars": 37235,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T16:54:20.214Z"
@@ -862,7 +862,7 @@
                         "open_issues": 128,
                         "owner": "openai",
                         "repo": "gym",
-                        "stars": 37236,
+                        "stars": 37235,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T16:54:20.214Z"
@@ -956,11 +956,11 @@
                         "id": 114143182,
                         "language": "Python",
                         "license": "NOASSERTION",
-                        "last_commit": "2026-11-30T10:21:14Z",
-                        "open_issues": 30,
+                        "last_commit": "2026-12-01T18:32:10Z",
+                        "open_issues": 24,
                         "owner": "Farama-Foundation",
                         "repo": "Minigrid",
-                        "stars": 2547,
+                        "stars": 2548,
                         "topics": [
                           "gridworld-environment",
                           "gymnasium",
@@ -1016,11 +1016,11 @@
                         "id": 421134917,
                         "language": "Python",
                         "license": "MIT",
-                        "last_commit": "2026-11-30T12:11:29Z",
-                        "open_issues": 38,
+                        "last_commit": "2026-12-01T19:51:21Z",
+                        "open_issues": 37,
                         "owner": "Farama-Foundation",
                         "repo": "Gymnasium-Robotics",
-                        "stars": 1933,
+                        "stars": 1928,
                         "topics": [
                           "d4rl",
                           "gymnasium",
@@ -1051,11 +1051,11 @@
                         "id": 115744122,
                         "language": "Python",
                         "license": "Apache-2.0",
-                        "last_commit": "2026-11-30T15:22:05Z",
+                        "last_commit": "2026-12-01T17:16:07Z",
                         "open_issues": 148,
                         "owner": "google-deepmind",
                         "repo": "dm_control",
-                        "stars": 4733,
+                        "stars": 4735,
                         "topics": [
                           "artificial-intelligence",
                           "deep-learning",
@@ -1205,11 +1205,11 @@
                         "id": 115744122,
                         "language": "Python",
                         "license": "Apache-2.0",
-                        "last_commit": "2026-11-30T15:22:05Z",
+                        "last_commit": "2026-12-01T17:16:07Z",
                         "open_issues": 148,
                         "owner": "google-deepmind",
                         "repo": "dm_control",
-                        "stars": 4733,
+                        "stars": 4735,
                         "topics": [
                           "artificial-intelligence",
                           "deep-learning",
@@ -1399,7 +1399,7 @@
                         "open_issues": 241,
                         "owner": "minerllabs",
                         "repo": "minerl",
-                        "stars": 981,
+                        "stars": 982,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T16:54:20.214Z"
@@ -1423,11 +1423,11 @@
                         "id": 114143182,
                         "language": "Python",
                         "license": "NOASSERTION",
-                        "last_commit": "2026-11-30T10:21:14Z",
-                        "open_issues": 30,
+                        "last_commit": "2026-12-01T18:32:10Z",
+                        "open_issues": 24,
                         "owner": "Farama-Foundation",
                         "repo": "Minigrid",
-                        "stars": 2547,
+                        "stars": 2548,
                         "topics": [
                           "gridworld-environment",
                           "gymnasium",
@@ -1511,11 +1511,11 @@
                         "id": 547667434,
                         "language": "Python",
                         "license": "Apache-2.0",
-                        "last_commit": "2026-11-30T15:54:52Z",
+                        "last_commit": "2026-12-01T17:43:47Z",
                         "open_issues": 50,
                         "owner": "opendilab",
                         "repo": "LightZero",
-                        "stars": 1664,
+                        "stars": 1665,
                         "topics": [
                           "alpha-beta-pruning",
                           "alphazero",
@@ -1560,8 +1560,8 @@
                         "id": 207383121,
                         "language": "Python",
                         "license": "MIT",
-                        "last_commit": "2026-11-29T18:25:11Z",
-                        "open_issues": 24,
+                        "last_commit": "2026-12-01T18:28:14Z",
+                        "open_issues": 22,
                         "owner": "Farama-Foundation",
                         "repo": "Metaworld",
                         "stars": 1910,
@@ -1593,11 +1593,11 @@
                         "id": 115744122,
                         "language": "Python",
                         "license": "Apache-2.0",
-                        "last_commit": "2026-11-30T15:22:05Z",
+                        "last_commit": "2026-12-01T17:16:07Z",
                         "open_issues": 148,
                         "owner": "google-deepmind",
                         "repo": "dm_control",
-                        "stars": 4733,
+                        "stars": 4735,
                         "topics": [
                           "artificial-intelligence",
                           "deep-learning",
@@ -1657,11 +1657,11 @@
                         "id": 115744122,
                         "language": "Python",
                         "license": "Apache-2.0",
-                        "last_commit": "2026-11-30T15:22:05Z",
+                        "last_commit": "2026-12-01T17:16:07Z",
                         "open_issues": 148,
                         "owner": "google-deepmind",
                         "repo": "dm_control",
-                        "stars": 4733,
+                        "stars": 4735,
                         "topics": [
                           "artificial-intelligence",
                           "deep-learning",
@@ -1697,7 +1697,7 @@
                         "open_issues": 128,
                         "owner": "openai",
                         "repo": "gym",
-                        "stars": 37236,
+                        "stars": 37235,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T16:54:20.214Z"
@@ -1753,7 +1753,7 @@
                         "open_issues": 128,
                         "owner": "openai",
                         "repo": "gym",
-                        "stars": 37236,
+                        "stars": 37235,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T16:54:20.214Z"
@@ -1777,11 +1777,11 @@
                         "id": 115744122,
                         "language": "Python",
                         "license": "Apache-2.0",
-                        "last_commit": "2026-11-30T15:22:05Z",
+                        "last_commit": "2026-12-01T17:16:07Z",
                         "open_issues": 148,
                         "owner": "google-deepmind",
                         "repo": "dm_control",
-                        "stars": 4733,
+                        "stars": 4735,
                         "topics": [
                           "artificial-intelligence",
                           "deep-learning",
@@ -1817,7 +1817,7 @@
                         "open_issues": 128,
                         "owner": "openai",
                         "repo": "gym",
-                        "stars": 37236,
+                        "stars": 37235,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T16:54:20.214Z"
@@ -1883,8 +1883,8 @@
                         "id": 207383121,
                         "language": "Python",
                         "license": "MIT",
-                        "last_commit": "2026-11-29T18:25:11Z",
-                        "open_issues": 24,
+                        "last_commit": "2026-12-01T18:28:14Z",
+                        "open_issues": 22,
                         "owner": "Farama-Foundation",
                         "repo": "Metaworld",
                         "stars": 1910,
@@ -2107,11 +2107,11 @@
                         "id": 115744122,
                         "language": "Python",
                         "license": "Apache-2.0",
-                        "last_commit": "2026-11-30T15:22:05Z",
+                        "last_commit": "2026-12-01T17:16:07Z",
                         "open_issues": 148,
                         "owner": "google-deepmind",
                         "repo": "dm_control",
-                        "stars": 4733,
+                        "stars": 4735,
                         "topics": [
                           "artificial-intelligence",
                           "deep-learning",
@@ -2171,11 +2171,11 @@
                         "id": 115744122,
                         "language": "Python",
                         "license": "Apache-2.0",
-                        "last_commit": "2026-11-30T15:22:05Z",
+                        "last_commit": "2026-12-01T17:16:07Z",
                         "open_issues": 148,
                         "owner": "google-deepmind",
                         "repo": "dm_control",
-                        "stars": 4733,
+                        "stars": 4735,
                         "topics": [
                           "artificial-intelligence",
                           "deep-learning",
@@ -2242,11 +2242,11 @@
                         "id": 115744122,
                         "language": "Python",
                         "license": "Apache-2.0",
-                        "last_commit": "2026-11-30T15:22:05Z",
+                        "last_commit": "2026-12-01T17:16:07Z",
                         "open_issues": 148,
                         "owner": "google-deepmind",
                         "repo": "dm_control",
-                        "stars": 4733,
+                        "stars": 4735,
                         "topics": [
                           "artificial-intelligence",
                           "deep-learning",
@@ -2282,7 +2282,7 @@
                         "open_issues": 128,
                         "owner": "openai",
                         "repo": "gym",
-                        "stars": 37236,
+                        "stars": 37235,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T16:54:20.214Z"
@@ -2352,7 +2352,7 @@
                         "open_issues": 128,
                         "owner": "openai",
                         "repo": "gym",
-                        "stars": 37236,
+                        "stars": 37235,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T16:54:20.214Z"
@@ -2461,10 +2461,10 @@
                         "language": "Jupyter Notebook",
                         "license": "Apache-2.0",
                         "last_commit": "2026-06-17T13:51:27Z",
-                        "open_issues": 360,
+                        "open_issues": 359,
                         "owner": "google-deepmind",
                         "repo": "deepmind-research",
-                        "stars": 15318,
+                        "stars": 15325,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T16:54:20.214Z"
@@ -2638,11 +2638,11 @@
                         "id": 115744122,
                         "language": "Python",
                         "license": "Apache-2.0",
-                        "last_commit": "2026-11-30T15:22:05Z",
+                        "last_commit": "2026-12-01T17:16:07Z",
                         "open_issues": 148,
                         "owner": "google-deepmind",
                         "repo": "dm_control",
-                        "stars": 4733,
+                        "stars": 4735,
                         "topics": [
                           "artificial-intelligence",
                           "deep-learning",
@@ -2734,7 +2734,7 @@
                         "open_issues": 128,
                         "owner": "openai",
                         "repo": "gym",
-                        "stars": 37236,
+                        "stars": 37235,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T16:54:20.214Z"
@@ -2762,7 +2762,7 @@
                         "open_issues": 128,
                         "owner": "openai",
                         "repo": "gym",
-                        "stars": 37236,
+                        "stars": 37235,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T16:54:20.214Z"
@@ -2790,7 +2790,7 @@
                         "open_issues": 128,
                         "owner": "openai",
                         "repo": "gym",
-                        "stars": 37236,
+                        "stars": 37235,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T16:54:20.214Z"
@@ -2818,7 +2818,7 @@
                         "open_issues": 128,
                         "owner": "openai",
                         "repo": "gym",
-                        "stars": 37236,
+                        "stars": 37235,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T16:54:20.214Z"
@@ -2870,11 +2870,11 @@
                         "id": 115744122,
                         "language": "Python",
                         "license": "Apache-2.0",
-                        "last_commit": "2026-11-30T15:22:05Z",
+                        "last_commit": "2026-12-01T17:16:07Z",
                         "open_issues": 148,
                         "owner": "google-deepmind",
                         "repo": "dm_control",
-                        "stars": 4733,
+                        "stars": 4735,
                         "topics": [
                           "artificial-intelligence",
                           "deep-learning",
@@ -3066,7 +3066,7 @@
                         "open_issues": 65,
                         "owner": "google-deepmind",
                         "repo": "pysc2",
-                        "stars": 8341,
+                        "stars": 8342,
                         "topics": [
                           "blizzard-api",
                           "deepmind",
@@ -3297,7 +3297,7 @@
                         "open_issues": 117,
                         "owner": "dennybritz",
                         "repo": "reinforcement-learning",
-                        "stars": 22187,
+                        "stars": 22189,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T16:54:20.214Z"
@@ -3381,7 +3381,7 @@
                         "open_issues": 128,
                         "owner": "openai",
                         "repo": "gym",
-                        "stars": 37236,
+                        "stars": 37235,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T16:54:20.214Z"
@@ -3405,11 +3405,11 @@
                         "id": 115744122,
                         "language": "Python",
                         "license": "Apache-2.0",
-                        "last_commit": "2026-11-30T15:22:05Z",
+                        "last_commit": "2026-12-01T17:16:07Z",
                         "open_issues": 148,
                         "owner": "google-deepmind",
                         "repo": "dm_control",
-                        "stars": 4733,
+                        "stars": 4735,
                         "topics": [
                           "artificial-intelligence",
                           "deep-learning",
@@ -3455,11 +3455,11 @@
                         "id": 115744122,
                         "language": "Python",
                         "license": "Apache-2.0",
-                        "last_commit": "2026-11-30T15:22:05Z",
+                        "last_commit": "2026-12-01T17:16:07Z",
                         "open_issues": 148,
                         "owner": "google-deepmind",
                         "repo": "dm_control",
-                        "stars": 4733,
+                        "stars": 4735,
                         "topics": [
                           "artificial-intelligence",
                           "deep-learning",
@@ -3491,11 +3491,11 @@
                         "id": 115744122,
                         "language": "Python",
                         "license": "Apache-2.0",
-                        "last_commit": "2026-11-30T15:22:05Z",
+                        "last_commit": "2026-12-01T17:16:07Z",
                         "open_issues": 148,
                         "owner": "google-deepmind",
                         "repo": "dm_control",
-                        "stars": 4733,
+                        "stars": 4735,
                         "topics": [
                           "artificial-intelligence",
                           "deep-learning",
@@ -3531,7 +3531,7 @@
                         "open_issues": 128,
                         "owner": "openai",
                         "repo": "gym",
-                        "stars": 37236,
+                        "stars": 37235,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T16:54:20.214Z"
@@ -3587,7 +3587,7 @@
                         "open_issues": 231,
                         "owner": "huawei-noah",
                         "repo": "SMARTS",
-                        "stars": 1136,
+                        "stars": 1135,
                         "topics": [
                           "autonomous-driving",
                           "python",
@@ -3672,11 +3672,11 @@
                         "id": 115744122,
                         "language": "Python",
                         "license": "Apache-2.0",
-                        "last_commit": "2026-11-30T15:22:05Z",
+                        "last_commit": "2026-12-01T17:16:07Z",
                         "open_issues": 148,
                         "owner": "google-deepmind",
                         "repo": "dm_control",
-                        "stars": 4733,
+                        "stars": 4735,
                         "topics": [
                           "artificial-intelligence",
                           "deep-learning",
@@ -3782,7 +3782,7 @@
                         "open_issues": 128,
                         "owner": "openai",
                         "repo": "gym",
-                        "stars": 37236,
+                        "stars": 37235,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T16:54:20.214Z"
@@ -3866,7 +3866,7 @@
                         "open_issues": 128,
                         "owner": "openai",
                         "repo": "gym",
-                        "stars": 37236,
+                        "stars": 37235,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T16:54:20.214Z"
@@ -3890,11 +3890,11 @@
                         "id": 115744122,
                         "language": "Python",
                         "license": "Apache-2.0",
-                        "last_commit": "2026-11-30T15:22:05Z",
+                        "last_commit": "2026-12-01T17:16:07Z",
                         "open_issues": 148,
                         "owner": "google-deepmind",
                         "repo": "dm_control",
-                        "stars": 4733,
+                        "stars": 4735,
                         "topics": [
                           "artificial-intelligence",
                           "deep-learning",
@@ -3930,7 +3930,7 @@
                         "open_issues": 128,
                         "owner": "openai",
                         "repo": "gym",
-                        "stars": 37236,
+                        "stars": 37235,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T16:54:20.214Z"
@@ -3954,11 +3954,11 @@
                         "id": 115744122,
                         "language": "Python",
                         "license": "Apache-2.0",
-                        "last_commit": "2026-11-30T15:22:05Z",
+                        "last_commit": "2026-12-01T17:16:07Z",
                         "open_issues": 148,
                         "owner": "google-deepmind",
                         "repo": "dm_control",
-                        "stars": 4733,
+                        "stars": 4735,
                         "topics": [
                           "artificial-intelligence",
                           "deep-learning",
@@ -4232,11 +4232,11 @@
                         "id": 115744122,
                         "language": "Python",
                         "license": "Apache-2.0",
-                        "last_commit": "2026-11-30T15:22:05Z",
+                        "last_commit": "2026-12-01T17:16:07Z",
                         "open_issues": 148,
                         "owner": "google-deepmind",
                         "repo": "dm_control",
-                        "stars": 4733,
+                        "stars": 4735,
                         "topics": [
                           "artificial-intelligence",
                           "deep-learning",
@@ -4272,7 +4272,7 @@
                         "open_issues": 128,
                         "owner": "openai",
                         "repo": "gym",
-                        "stars": 37236,
+                        "stars": 37235,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T16:54:20.214Z"
@@ -4296,11 +4296,11 @@
                         "id": 70025487,
                         "language": "Python",
                         "license": "MIT",
-                        "last_commit": "2026-11-30T11:27:26Z",
-                        "open_issues": 1,
+                        "last_commit": "2026-12-01T12:16:32Z",
+                        "open_issues": 0,
                         "owner": "MattChanTK",
                         "repo": "gym-maze",
-                        "stars": 377,
+                        "stars": 378,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T16:54:20.214Z"
@@ -4324,11 +4324,11 @@
                         "id": 114143182,
                         "language": "Python",
                         "license": "NOASSERTION",
-                        "last_commit": "2026-11-30T10:21:14Z",
-                        "open_issues": 30,
+                        "last_commit": "2026-12-01T18:32:10Z",
+                        "open_issues": 24,
                         "owner": "Farama-Foundation",
                         "repo": "Minigrid",
-                        "stars": 2547,
+                        "stars": 2548,
                         "topics": [
                           "gridworld-environment",
                           "gymnasium",
@@ -4360,7 +4360,7 @@
                         "open_issues": 128,
                         "owner": "openai",
                         "repo": "gym",
-                        "stars": 37236,
+                        "stars": 37235,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T16:54:20.214Z"
@@ -4385,10 +4385,10 @@
                         "language": "Jupyter Notebook",
                         "license": "Apache-2.0",
                         "last_commit": "2026-06-17T13:51:27Z",
-                        "open_issues": 360,
+                        "open_issues": 359,
                         "owner": "google-deepmind",
                         "repo": "deepmind-research",
-                        "stars": 15318,
+                        "stars": 15325,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T16:54:20.214Z"
@@ -4416,7 +4416,7 @@
                         "open_issues": 128,
                         "owner": "openai",
                         "repo": "gym",
-                        "stars": 37236,
+                        "stars": 37235,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T16:54:20.214Z"
@@ -4440,11 +4440,11 @@
                         "id": 114143182,
                         "language": "Python",
                         "license": "NOASSERTION",
-                        "last_commit": "2026-11-30T10:21:14Z",
-                        "open_issues": 30,
+                        "last_commit": "2026-12-01T18:32:10Z",
+                        "open_issues": 24,
                         "owner": "Farama-Foundation",
                         "repo": "Minigrid",
-                        "stars": 2547,
+                        "stars": 2548,
                         "topics": [
                           "gridworld-environment",
                           "gymnasium",
@@ -4686,7 +4686,7 @@
                         "open_issues": 128,
                         "owner": "openai",
                         "repo": "gym",
-                        "stars": 37236,
+                        "stars": 37235,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T16:54:20.214Z"
@@ -4710,8 +4710,8 @@
                         "id": 207383121,
                         "language": "Python",
                         "license": "MIT",
-                        "last_commit": "2026-11-29T18:25:11Z",
-                        "open_issues": 24,
+                        "last_commit": "2026-12-01T18:28:14Z",
+                        "open_issues": 22,
                         "owner": "Farama-Foundation",
                         "repo": "Metaworld",
                         "stars": 1910,
@@ -4744,10 +4744,10 @@
                         "language": "Jupyter Notebook",
                         "license": "Apache-2.0",
                         "last_commit": "2026-06-17T13:51:27Z",
-                        "open_issues": 360,
+                        "open_issues": 359,
                         "owner": "google-deepmind",
                         "repo": "deepmind-research",
-                        "stars": 15318,
+                        "stars": 15325,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T16:54:20.214Z"
@@ -4803,7 +4803,7 @@
                         "open_issues": 128,
                         "owner": "openai",
                         "repo": "gym",
-                        "stars": 37236,
+                        "stars": 37235,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T16:54:20.214Z"
@@ -4859,7 +4859,7 @@
                         "open_issues": 128,
                         "owner": "openai",
                         "repo": "gym",
-                        "stars": 37236,
+                        "stars": 37235,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T16:54:20.214Z"
@@ -4929,7 +4929,7 @@
                         "open_issues": 128,
                         "owner": "openai",
                         "repo": "gym",
-                        "stars": 37236,
+                        "stars": 37235,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T16:54:20.214Z"
@@ -4953,8 +4953,8 @@
                         "id": 207383121,
                         "language": "Python",
                         "license": "MIT",
-                        "last_commit": "2026-11-29T18:25:11Z",
-                        "open_issues": 24,
+                        "last_commit": "2026-12-01T18:28:14Z",
+                        "open_issues": 22,
                         "owner": "Farama-Foundation",
                         "repo": "Metaworld",
                         "stars": 1910,
@@ -5018,7 +5018,7 @@
                         "open_issues": 128,
                         "owner": "openai",
                         "repo": "gym",
-                        "stars": 37236,
+                        "stars": 37235,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T16:54:20.214Z"
@@ -5079,7 +5079,7 @@
                         "open_issues": 128,
                         "owner": "openai",
                         "repo": "gym",
-                        "stars": 37236,
+                        "stars": 37235,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T16:54:20.214Z"
@@ -5103,11 +5103,11 @@
                         "id": 115744122,
                         "language": "Python",
                         "license": "Apache-2.0",
-                        "last_commit": "2026-11-30T15:22:05Z",
+                        "last_commit": "2026-12-01T17:16:07Z",
                         "open_issues": 148,
                         "owner": "google-deepmind",
                         "repo": "dm_control",
-                        "stars": 4733,
+                        "stars": 4735,
                         "topics": [
                           "artificial-intelligence",
                           "deep-learning",
@@ -5143,7 +5143,7 @@
                         "open_issues": 128,
                         "owner": "openai",
                         "repo": "gym",
-                        "stars": 37236,
+                        "stars": 37235,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T16:54:20.214Z"
@@ -5207,11 +5207,11 @@
                     "id": 115744122,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-30T15:22:05Z",
+                    "last_commit": "2026-12-01T17:16:07Z",
                     "open_issues": 148,
                     "owner": "google-deepmind",
                     "repo": "dm_control",
-                    "stars": 4733,
+                    "stars": 4735,
                     "topics": [
                       "artificial-intelligence",
                       "deep-learning",
@@ -5271,11 +5271,11 @@
                     "id": 115744122,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-30T15:22:05Z",
+                    "last_commit": "2026-12-01T17:16:07Z",
                     "open_issues": 148,
                     "owner": "google-deepmind",
                     "repo": "dm_control",
-                    "stars": 4733,
+                    "stars": 4735,
                     "topics": [
                       "artificial-intelligence",
                       "deep-learning",
@@ -5407,11 +5407,11 @@
             "id": 1096700651,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-30T11:29:32Z",
+            "last_commit": "2026-12-01T11:02:39Z",
             "open_issues": 30,
             "owner": "ParamThakkar123",
             "repo": "simulusion",
-            "stars": 47,
+            "stars": 48,
             "topics": [
               "ai-agents",
               "dreamer",
@@ -5442,7 +5442,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T16:06:00.873Z",
+    "last_updated": "2026-12-01T23:05:00.120Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome model based RL resources (continually updated)",
